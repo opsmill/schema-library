@@ -614,7 +614,7 @@ all = [
 
 [[package]]
 name = "infrahub-testcontainers"
-version = "1.12.4"
+version = "1.12.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -624,9 +624,9 @@ dependencies = [
     { name = "pytest" },
     { name = "testcontainers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/58/b9/8d6891441757570c833572ea8ac33bd7cb469c55e3242749d8eef7f1102b/infrahub_testcontainers-1.12.4.tar.gz", hash = "sha256:2e11d66cee4955e9f7da11943494bb29707b3369b295a98c58d6a4007577eabf", size = 23340, upload-time = "2026-11-27T17:44:41.206Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/85/8b/07a9130a85d4f39e3037a73ae5a461857cee561a3c553218b0839dbff111/infrahub_testcontainers-1.12.5.tar.gz", hash = "sha256:edcccf2c44621af3b950c63809ff12b94347ff6b8ccc880c30e02e23f7ce2ca3", size = 23339, upload-time = "2026-12-02T10:23:13.792Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b6/57/ba92cd5c818076c2fd5627ba595dc54ae928332da0c1ac10a4b70d06485e/infrahub_testcontainers-1.12.4-py3-none-any.whl", hash = "sha256:25bede5343242675ac5f99a7e71cf028b74340aa00232c338c279e17523dcd4a", size = 30065, upload-time = "2026-11-27T17:44:40.463Z" },
+    { url = "https://files.pythonhosted.org/packages/ab/94/dcf502d83d5f8182253e2f150874ee32e3b047af32bcd7ecfea3192ce0d6/infrahub_testcontainers-1.12.5-py3-none-any.whl", hash = "sha256:c94386958e537c6cba680375bbdcdc311bab25daa507dfdf0e33507606be2851", size = 30066, upload-time = "2026-12-02T10:23:12.86Z" },
 ]
 
 [[package]]
@@ -1863,7 +1863,7 @@ dev = [
     { name = "vale", specifier = ">=3.13.0.0" },
     { name = "yamllint", specifier = ">=1.37.1" },
 ]
-integration = [{ name = "infrahub-testcontainers", specifier = "==1.12.4" }]
+integration = [{ name = "infrahub-testcontainers", specifier = "==1.12.5" }]
 
 [[package]]
 name = "semver"
