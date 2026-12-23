@@ -226,7 +226,7 @@ nodes:
         optional: false
   - name: FQDN
     namespace: Security
-    description: "Full Qualified Domain Name"
+    description: "Fully Qualified Domain Name"
     include_in_menu: true
     icon: "eos-icons:dns"
     menu_placement: SecurityPolicy

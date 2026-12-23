@@ -9,7 +9,7 @@ version: "1.0"
 generics:
   - name: ManagementServer
     namespace: Network
-    description: "Generic model for network management server (dns, ntp, and dhcp)."
+    description: "Generic model for network management servers (DNS, NTP, and DHCP)."
     label: "Network Management Servers"
     human_friendly_id:
       - name__value
@@ -278,7 +278,7 @@ nodes:
   # --------------------  Network Management Servers --------------------
   - name: DhcpOption
     namespace: Network
-    description: "Represents a configurable option within a Dhcp server."
+    description: "Represents a configurable option within a DHCP server."
     label: "Dhcp Option"
     icon: "gis:globe-options"
     menu_placement: "NetworkManagementServer"
@@ -303,7 +303,7 @@ nodes:
         order_weight: 2100
   - name: DhcpServer
     namespace: Network
-    description: "Represents a Dhcp server in the network."
+    description: "Represents a DHCP server in the network."
     label: "Dhcp Server"
     icon: "eos-icons:ip"
     menu_placement: "NetworkManagementServer"
@@ -338,7 +338,7 @@ nodes:
       - NetworkManagementServer
   - name: NTPServer
     namespace: Network
-    description: "Represents a NTP server in the network."
+    description: "Represents an NTP server in the network."
     label: "NTP Server"
     icon: "iconoir:time-zone"
     menu_placement: "NetworkManagementServer"

@@ -366,7 +366,7 @@ nodes:
 
   - name: Platform
     namespace: Dcim
-    description: A Platform represent the type of software running on a device.
+    description: A Platform represents the type of software running on a device.
     label: Platform
     icon: mdi:application-cog-outline
     include_in_menu: true
@@ -466,7 +466,7 @@ nodes:
             color: "#e6e6fa"
           - name: tor
             label: Tor Switch
-            description: Tor switch part of a Fabric.
+            description: ToR switch part of a Fabric.
             color: "#e8e7fd"
         optional: true
         order_weight: 1300
