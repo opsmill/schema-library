@@ -80,7 +80,7 @@ generics:
             color: "#ffff7f"
           - name: decommissioned
             label: Decommissioned
-            description: Decommissioned might be broken or not used anymore.
+            description: Decommissioned; might be broken or no longer in use.
             color: "#ffd27f"
         optional: false
         order_weight: 1200

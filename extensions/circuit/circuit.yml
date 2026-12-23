@@ -11,7 +11,7 @@ nodes:
   # TODO: Maybe create a generic, we would have colored circuits, cross co, for instance
   - name: Circuit
     namespace: Dcim
-    description: A Circuit represent service operated by a provider.
+    description: A Circuit represents a service operated by a provider.
     label: Circuit
     icon: mdi:cable-data
     include_in_menu: true

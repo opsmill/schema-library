@@ -97,7 +97,7 @@ A schema for defining and managing network topology, strategies, and services.
 ### DhcpOption
 
 - **Label:** Dhcp Option
-- **Description:** Represents a configurable option within a Dhcp server.
+- **Description:** Represents a configurable option within a DHCP server.
 - **Namespace:** Network
 - **Icon:** gis:globe-options
 - **Human Friendly ID:** name__value
@@ -114,7 +114,7 @@ A schema for defining and managing network topology, strategies, and services.
 ### DhcpServer
 
 - **Label:** Dhcp Server
-- **Description:** Represents a Dhcp server in the network.
+- **Description:** Represents a DHCP server in the network.
 - **Namespace:** Network
 - **Icon:** eos-icons:ip
 - **Human Friendly ID:** name__value
@@ -144,7 +144,7 @@ A schema for defining and managing network topology, strategies, and services.
 ### NTPServer
 
 - **Label:** NTP Server
-- **Description:** Represents a NTP server in the network.
+- **Description:** Represents an NTP server in the network.
 - **Namespace:** Network
 - **Icon:** iconoir:time-zone
 - **Human Friendly ID:** name__value
@@ -200,7 +200,7 @@ A schema for defining and managing network topology, strategies, and services.
 ### ManagementServer
 
 - **Label:** Network Management Servers
-- **Description:** Generic model for network management server (dns, ntp, and dhcp).
+- **Description:** Generic model for network management servers (DNS, NTP, and DHCP).
 - **Namespace:** Network
 - **Human Friendly ID:** name__value
 
@@ -293,7 +293,7 @@ version: '1.0'
 generics:
 - name: ManagementServer
   namespace: Network
-  description: Generic model for network management server (dns, ntp, and dhcp).
+  description: Generic model for network management servers (DNS, NTP, and DHCP).
   label: Network Management Servers
   human_friendly_id:
   - name__value
@@ -561,7 +561,7 @@ nodes:
     order_weight: 1400
 - name: DhcpOption
   namespace: Network
-  description: Represents a configurable option within a Dhcp server.
+  description: Represents a configurable option within a DHCP server.
   label: Dhcp Option
   icon: gis:globe-options
   menu_placement: NetworkManagementServer
@@ -587,7 +587,7 @@ nodes:
     order_weight: 2100
 - name: DhcpServer
   namespace: Network
-  description: Represents a Dhcp server in the network.
+  description: Represents a DHCP server in the network.
   label: Dhcp Server
   icon: eos-icons:ip
   menu_placement: NetworkManagementServer
@@ -624,7 +624,7 @@ nodes:
   - NetworkManagementServer
 - name: NTPServer
   namespace: Network
-  description: Represents a NTP server in the network.
+  description: Represents an NTP server in the network.
   label: NTP Server
   icon: iconoir:time-zone
   menu_placement: NetworkManagementServer

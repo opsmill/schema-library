@@ -10,7 +10,7 @@ version: "1.0"
 generics:
   - name: DeviceWithPhysicalDisks
     namespace: Dcim
-    description: Generic that hold relationship toward physical disks. To apply on device that can have physical disks.
+    description: Generic that holds relationships to physical disks. To apply on devices that can have physical disks.
     include_in_menu: false
     attributes:
       # Here so HFIDs and computed names can resolve, see DcimPhysicalDevice.name.

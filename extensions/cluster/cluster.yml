@@ -46,7 +46,7 @@ generics:
 
   - name: GenericComputeUnitNodes
     namespace: Cluster
-    description: A generic to apply on clusters that can be built out of generic compute units.
+    description: A generic that applies to clusters built from generic compute units.
     include_in_menu: false
     relationships:
       - name: nodes

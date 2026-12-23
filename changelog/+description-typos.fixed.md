@@ -1,0 +1,1 @@
+Corrected typos and grammar in schema descriptions, for example "A Circuit represents a service operated by a provider" and "Fully Qualified Domain Name". Only descriptions changed; node names, attributes and relationships are the same.
